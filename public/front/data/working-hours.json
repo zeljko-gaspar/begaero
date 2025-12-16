@@ -1,0 +1,62 @@
+[
+    {
+        "mesec": "Januar",
+        "radni_dani": 23,
+        "casovi": "184"
+    },
+    {
+        "mesec": "Februar",
+        "radni_dani": 20,
+        "casovi": 160
+    },
+    {
+        "mesec": "Mart",
+        "radni_dani": 21,
+        "casovi": 168
+    },
+    {
+        "mesec": "April",
+        "radni_dani": 22,
+        "casovi": 176
+    },
+    {
+        "mesec": "Maj",
+        "radni_dani": 22,
+        "casovi": 176
+    },
+    {
+        "mesec": "Jun",
+        "radni_dani": 21,
+        "casovi": 168
+    },
+    {
+        "mesec": "Jul",
+        "radni_dani": 23,
+        "casovi": 184
+    },
+    {
+        "mesec": "Avgust",
+        "radni_dani": 21,
+        "casovi": 168
+    },
+    {
+        "mesec": "Septembar",
+        "radni_dani": 22,
+        "casovi": 176
+    },
+    {
+        "mesec": "Oktobar",
+        "radni_dani": 23,
+        "casovi": 184
+    },
+    {
+        "mesec": "Novembar",
+        "radni_dani": 20,
+        "casovi": 160
+    },
+    {
+        "mesec": "Decembar",
+        "radni_dani": 23,
+        "casovi": "184"
+    }
+]

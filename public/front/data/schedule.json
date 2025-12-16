@@ -1,0 +1,129 @@
+{
+    "2025": {
+        "11": {
+            "title": "11\/2025",
+            "days": {
+                "30": {
+                    "shift": "OFF",
+                    "note": "odmor"
+                },
+                "29": {
+                    "shift": "OFF",
+                    "note": "odmor"
+                },
+                "28": {
+                    "shift": "OFF",
+                    "note": "odmor"
+                },
+                "27": {
+                    "shift": "OFF",
+                    "note": "odmor"
+                },
+                "26": {
+                    "shift": "OFF",
+                    "note": "odmor"
+                },
+                "25": {
+                    "shift": "OFF",
+                    "note": "odmor"
+                },
+                "24": {
+                    "shift": "OFF",
+                    "note": "odmor"
+                },
+                "23": {
+                    "shift": "OFF",
+                    "note": "odmor"
+                },
+                "22": {
+                    "shift": "OFF",
+                    "note": "odmor"
+                },
+                "21": {
+                    "shift": "OFF",
+                    "note": "odmor"
+                },
+                "20": {
+                    "shift": "OFF",
+                    "note": "odmor"
+                },
+                "19": {
+                    "shift": "OFF",
+                    "note": "odmor"
+                },
+                "18": {
+                    "shift": "OFF",
+                    "note": "odmor"
+                },
+                "17": {
+                    "shift": "OFF",
+                    "note": "odmor"
+                },
+                "16": {
+                    "shift": "OFF",
+                    "note": ""
+                },
+                "15": {
+                    "shift": "19-07",
+                    "note": ""
+                },
+                "13": {
+                    "shift": "19-07",
+                    "note": ""
+                },
+                "11": {
+                    "shift": "19-07",
+                    "note": ""
+                },
+                "09": {
+                    "shift": "19-07",
+                    "note": ""
+                },
+                "07": {
+                    "shift": "19-07",
+                    "note": ""
+                },
+                "05": {
+                    "shift": "19-07",
+                    "note": ""
+                },
+                "03": {
+                    "shift": "19-07",
+                    "note": ""
+                },
+                "01": {
+                    "shift": "19-07",
+                    "note": ""
+                },
+                "02": {
+                    "shift": "OFF",
+                    "note": ""
+                },
+                "04": {
+                    "shift": "OFF",
+                    "note": ""
+                },
+                "06": {
+                    "shift": "OFF",
+                    "note": ""
+                },
+                "08": {
+                    "shift": "OFF",
+                    "note": ""
+                },
+                "10": {
+                    "shift": "OFF",
+                    "note": ""
+                },
+                "12": {
+                    "shift": "OFF",
+                    "note": ""
+                },
+                "14": {
+                    "shift": "OFF",
+                    "note": ""
+                }
+            }
+        }
+    }
+}

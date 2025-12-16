@@ -1,0 +1,148 @@
+{
+    "transactions": [
+        {
+            "date": "27.09.2025",
+            "time": "23:29",
+            "type": "unos",
+            "spediter": "MM",
+            "quantity": 78,
+            "note": ""
+        },
+        {
+            "date": "27.09.2025",
+            "time": "23:29",
+            "type": "razduzenje",
+            "spediter": "MM",
+            "quantity": 56,
+            "note": ""
+        },
+        {
+            "date": "27.09.2025",
+            "time": "23:29",
+            "type": "unos",
+            "spediter": "Mil\u0161ped",
+            "quantity": 57,
+            "note": ""
+        },
+        {
+            "date": "27.09.2025",
+            "time": "23:34",
+            "type": "razduzenje",
+            "spediter": "Magacin",
+            "quantity": 567,
+            "note": ""
+        },
+        {
+            "date": "27.09.2025",
+            "time": "23:34",
+            "type": "unos",
+            "spediter": "Magacin",
+            "quantity": 1000,
+            "note": ""
+        },
+        {
+            "date": "27.09.2025",
+            "time": "23:34",
+            "type": "unos",
+            "spediter": "Transfera",
+            "quantity": 78,
+            "note": ""
+        },
+        {
+            "date": "27.09.2025",
+            "time": "23:34",
+            "type": "razduzenje",
+            "spediter": "Mil\u0161ped",
+            "quantity": 11,
+            "note": ""
+        },
+        {
+            "date": "27.09.2025",
+            "time": "23:34",
+            "type": "razduzenje",
+            "spediter": "MM",
+            "quantity": 56,
+            "note": ""
+        },
+        {
+            "date": "28.09.2025",
+            "time": "04:33",
+            "type": "razduzenje",
+            "spediter": "Transfera",
+            "quantity": 33,
+            "note": ""
+        },
+        {
+            "date": "29.09.2025",
+            "time": "13:06",
+            "type": "razduzenje",
+            "spediter": "Transfera",
+            "quantity": 10,
+            "note": ""
+        },
+        {
+            "date": "29.09.2025",
+            "time": "23:45",
+            "type": "razduzenje",
+            "spediter": "Mil\u0161ped",
+            "quantity": 16,
+            "note": ""
+        },
+        {
+            "date": "01.10.2025",
+            "time": "12:43",
+            "type": "unos",
+            "spediter": "Mil\u0161ped",
+            "quantity": 12,
+            "note": ""
+        },
+        {
+            "date": "04.10.2025",
+            "time": "16:44",
+            "type": "razduzenje",
+            "spediter": "Mil\u0161ped",
+            "quantity": 56,
+            "note": ""
+        },
+        {
+            "date": "06.10.2025",
+            "time": "14:55",
+            "type": "unos",
+            "spediter": "Mil\u0161ped",
+            "quantity": 50,
+            "note": ""
+        },
+        {
+            "date": "08.10.2025",
+            "time": "15:03",
+            "type": "unos",
+            "spediter": "MM",
+            "quantity": 20,
+            "note": ""
+        },
+        {
+            "date": "08.10.2025",
+            "time": "15:08",
+            "type": "razduzenje",
+            "spediter": "Mil\u0161ped",
+            "quantity": 10,
+            "note": ""
+        },
+        {
+            "date": "14.11.2025",
+            "time": "06:04",
+            "type": "razduzenje",
+            "spediter": "Mil\u0161ped",
+            "quantity": 20,
+            "note": ""
+        },
+        {
+            "date": "14.11.2025",
+            "time": "06:04",
+            "type": "unos",
+            "spediter": "Mil\u0161ped",
+            "quantity": 20,
+            "note": ""
+        }
+    ]
+}

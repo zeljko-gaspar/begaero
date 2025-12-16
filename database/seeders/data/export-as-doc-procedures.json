@@ -1,0 +1,43 @@
+{
+	"USA": {
+		"label": "USA",
+		"doc_prepare": "ISKOPIRATI:<br>a) tranzit:<br>-master 2x<br>-haus 1x(ako ima)<br>-jemen 1x<br>-tsa beg 1x<br>-tsa dolazni 1x(ako ima)<br>-maas 1x(ako ima)<br>-dolazni manifest (ako ima)<br>b)beg:<br>-master 2x<br>-haus 1x(ako ima)<br>-jemen 1x<br>-tsa beg 1x<br>-regulated agent statement 1x<br>-shiper security 1x(ako ima)<br>-a.t.a. karnet 3x (ako ima)<br><br>IZRADITI:<br>-fbl<br>-premanifest<br>-manifest 11x (+3 pošta)<br>-weight statement 6x<br>-NOTOC 3x (ako ima)<br>-gatepass 2x<br>-teg",
+		"binder": "-manifest (J)<br>-fbl<br>-premanifest<br>-weight statement - kopija<br>-master - kopija<br>-haus - kopija<br>-tsa beg - kopija<br>-tsa dolazni - kopija<br>-jemen - kopija<br>-maas - kopija<br>-dolazni manifest (ako ima)<br>-ata karnet kopija (ako ima)<br>-regulated agent statement (ako ima)<br>-shiper security (ako ima)",
+		"kos": "-manifest (K)<br>-master - kopije",
+		"customs": "-manifest (Carina)<br>-carinski dokumenti/sažeta deklaracija<br>*ako ima više naimenovanja na sažetoj, onda je moguće da nema sažetu jer je poslata ranije carini",
+		"envelope": "-manifest 3x<br>-original dokumenti<br>-ata karnet kopija (ako ima)",
+		"above_envelope": "-manifest 4x<br>-weight statement 5x<br>-carinski papiri<br>-gatepass 2x<br>-NOTOC (ako ima) 3x (ako je DG roba onda 4x)",
+		"coordinator": "-manifest (čantra)",
+		"pir": "-tsa beg original<br>*stavlja se kod čantre na stolu.",
+		"uld": "-popunjeni teg sa obe strane okačiti sa šire strane, obično tamo gde je ruda",
+		"flights": "ord, jfk, dca",
+		"notes": "✖"
+	},"CHINA": {
+		"label": "CHINA",
+		"doc_prepare": "ISKOPIRATI:<br>a) tranzit:<br>-master 2x<br>-haus 1x(ako ima)<br>-dolazni manifest (ako ima)<br>b)beg:<br>-master 2x<br>-haus 1x(ako ima)<br><br><br>IZRADITI:<br>-fbl<br>-premanifest<br>-manifest 11x (+3 pošta)<br>-weight statement 6x<br>-NOTOC 3x (ako ima)<br>-gatepass 2x<br>-teg",
+		"binder": "-manifest (J)<br>-fbl<br>-premanifest<br>-weight statement - kopija<br>-master - kopije<br>-dolazni manifest (ako ima)",
+		"kos": "-manifest (K)<br>-master - kopije",
+		"customs": "-manifest (Carina)<br>-carinski dokumenti/sažeta deklaracija<br>*ako ima više naimenovanja na sažetoj, onda je moguće da nema sažetu jer je poslata ranije carini",
+		"envelope": "-manifest 3x<br>-original dokumenti",
+		"above_envelope": "-manifest 4x<br>-weight statement 6x<br>-carinski papiri<br>-gatepass 2x<br>-NOTOC (ako ima) 3x (ako je DG roba onda 4x)",
+		"coordinator": "-manifest (čantra)",
+		"pir": "✖",
+		"uld": "-popunjeni teg sa obe strane okačiti sa šire strane, obično tamo gde je ruda",
+		"flights": "can, pvg",
+		"notes": "tegovi za hunnan se stampaju iz foldera dokumenti koji se nalazi na desktopovima racunara"
+	},
+	"EVRO-MEDITERAN": {
+		"label": "EVRO-MEDITERAN",
+		"doc_prepare": "ISKOPIRATI:<br>-master 2x<br>-haus 1x<br><br>IZRADITI:<br>-fbl<br>-manifest 11x (+3 pošta)<br>-NOTOC 3x (ako ima)<br>-gatepass 2x",
+		"binder": "-manifest (J)<br>-fbl<br>-master - kopija",
+		"kos": "-manifest (K)<br>-master - kopije",
+		"customs": "-manifest (Carina)<br>-carinski dokumenti/sažeta deklaracija<br>*ako ima više naimenovanja na sažetoj, onda je moguće da nema sažetu jer je poslata ranije carini",
+		"envelope": "-manifest 3x<br>-original dokumenti",
+		"above_envelope": "-manifest 4x<br>-carinski papiri<br>-NOTOC 3x (ako ima)<br>-gatepass 2x-NOTOC(ako ima) 4/3x",
+		"coordinator": "-manifest (čantra)",
+		"pir": "✖",
+		"uld": "✖",
+		"flights": "✖",
+		"notes": "✖"
+	}
+}

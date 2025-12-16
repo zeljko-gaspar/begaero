@@ -1,0 +1,6541 @@
+{
+    "locations": [
+        {
+            "id": 1,
+            "naziv": "A101",
+            "tip": "uvozna",
+            "zauzeta": true,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 2,
+            "naziv": "A102",
+            "tip": "uvozna",
+            "zauzeta": true,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 3,
+            "naziv": "A103",
+            "tip": "uvozna",
+            "zauzeta": true,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 4,
+            "naziv": "A104",
+            "tip": "uvozna",
+            "zauzeta": true,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 5,
+            "naziv": "A105",
+            "tip": "uvozna",
+            "zauzeta": true,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 6,
+            "naziv": "A111",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 7,
+            "naziv": "A112",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 8,
+            "naziv": "A113",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 9,
+            "naziv": "A114",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 10,
+            "naziv": "A115",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 11,
+            "naziv": "A121",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 12,
+            "naziv": "A122",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 13,
+            "naziv": "A123",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 14,
+            "naziv": "A124",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 15,
+            "naziv": "A125",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 16,
+            "naziv": "A131",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 17,
+            "naziv": "A132",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 18,
+            "naziv": "A133",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 19,
+            "naziv": "A134",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 20,
+            "naziv": "A135",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 21,
+            "naziv": "A141",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 22,
+            "naziv": "A142",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 23,
+            "naziv": "A143",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 24,
+            "naziv": "A144",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 25,
+            "naziv": "A145",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 26,
+            "naziv": "A151",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 27,
+            "naziv": "A152",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 28,
+            "naziv": "A153",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 29,
+            "naziv": "A154",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 30,
+            "naziv": "A155",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 31,
+            "naziv": "A161",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 32,
+            "naziv": "A162",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 33,
+            "naziv": "A163",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 34,
+            "naziv": "A164",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 35,
+            "naziv": "A165",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 36,
+            "naziv": "A171",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 37,
+            "naziv": "A172",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 38,
+            "naziv": "A173",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 39,
+            "naziv": "A174",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 40,
+            "naziv": "A175",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 41,
+            "naziv": "A181",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 42,
+            "naziv": "A182",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 43,
+            "naziv": "A183",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 44,
+            "naziv": "A184",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 45,
+            "naziv": "A185",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 46,
+            "naziv": "A191",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 47,
+            "naziv": "A192",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 48,
+            "naziv": "A193",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 49,
+            "naziv": "A194",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 50,
+            "naziv": "A195",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 51,
+            "naziv": "A201",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 52,
+            "naziv": "A202",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 53,
+            "naziv": "A203",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 54,
+            "naziv": "A204",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 55,
+            "naziv": "A205",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 56,
+            "naziv": "A211",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 57,
+            "naziv": "A212",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 58,
+            "naziv": "A213",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 59,
+            "naziv": "A214",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 60,
+            "naziv": "A215",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 61,
+            "naziv": "A221",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 62,
+            "naziv": "A222",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 63,
+            "naziv": "A223",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 64,
+            "naziv": "A224",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 65,
+            "naziv": "A225",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 451,
+            "naziv": "B101",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 452,
+            "naziv": "B102",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 453,
+            "naziv": "B103",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 454,
+            "naziv": "B104",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 455,
+            "naziv": "B105",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 456,
+            "naziv": "B111",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 457,
+            "naziv": "B112",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 458,
+            "naziv": "B113",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 459,
+            "naziv": "B114",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 460,
+            "naziv": "B115",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 461,
+            "naziv": "B121",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 462,
+            "naziv": "B122",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 463,
+            "naziv": "B123",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 464,
+            "naziv": "B124",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 465,
+            "naziv": "B125",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 466,
+            "naziv": "B131",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 467,
+            "naziv": "B132",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 468,
+            "naziv": "B133",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 469,
+            "naziv": "B134",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 470,
+            "naziv": "B135",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 471,
+            "naziv": "B141",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 472,
+            "naziv": "B142",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 473,
+            "naziv": "B143",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 474,
+            "naziv": "B144",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 475,
+            "naziv": "B145",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 476,
+            "naziv": "B151",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 477,
+            "naziv": "B152",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 478,
+            "naziv": "B153",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 479,
+            "naziv": "B154",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 480,
+            "naziv": "B155",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 481,
+            "naziv": "B161",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 482,
+            "naziv": "B162",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 483,
+            "naziv": "B163",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 484,
+            "naziv": "B164",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 485,
+            "naziv": "B165",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 486,
+            "naziv": "B171",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 487,
+            "naziv": "B172",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 488,
+            "naziv": "B173",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 489,
+            "naziv": "B174",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 490,
+            "naziv": "B175",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 491,
+            "naziv": "B181",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 492,
+            "naziv": "B182",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 493,
+            "naziv": "B183",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 494,
+            "naziv": "B184",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 495,
+            "naziv": "B185",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 496,
+            "naziv": "B191",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 497,
+            "naziv": "B192",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 498,
+            "naziv": "B193",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 499,
+            "naziv": "B194",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 500,
+            "naziv": "B195",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 501,
+            "naziv": "B201",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 502,
+            "naziv": "B202",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 503,
+            "naziv": "B203",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 504,
+            "naziv": "B204",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 505,
+            "naziv": "B205",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 506,
+            "naziv": "B211",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 507,
+            "naziv": "B212",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 508,
+            "naziv": "B213",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 509,
+            "naziv": "B214",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 510,
+            "naziv": "B215",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 511,
+            "naziv": "B221",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 512,
+            "naziv": "B222",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 513,
+            "naziv": "B223",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 514,
+            "naziv": "B224",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 515,
+            "naziv": "B225",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 516,
+            "naziv": "B231",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 517,
+            "naziv": "B232",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 518,
+            "naziv": "B233",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 519,
+            "naziv": "B234",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 520,
+            "naziv": "B235",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 521,
+            "naziv": "B241",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 522,
+            "naziv": "B242",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 523,
+            "naziv": "B243",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 524,
+            "naziv": "B244",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 525,
+            "naziv": "B245",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 526,
+            "naziv": "B251",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 527,
+            "naziv": "B252",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 528,
+            "naziv": "B253",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 529,
+            "naziv": "B254",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 530,
+            "naziv": "B255",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 531,
+            "naziv": "B261",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 532,
+            "naziv": "B262",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 533,
+            "naziv": "B263",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 534,
+            "naziv": "B264",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 535,
+            "naziv": "B265",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 536,
+            "naziv": "B271",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 537,
+            "naziv": "B272",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 538,
+            "naziv": "B273",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 539,
+            "naziv": "B274",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 540,
+            "naziv": "B275",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 541,
+            "naziv": "B281",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 542,
+            "naziv": "B282",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 543,
+            "naziv": "B283",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 544,
+            "naziv": "B284",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 545,
+            "naziv": "B285",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 546,
+            "naziv": "B291",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 547,
+            "naziv": "B292",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 548,
+            "naziv": "B293",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 549,
+            "naziv": "B294",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 550,
+            "naziv": "B295",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 551,
+            "naziv": "B301",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 552,
+            "naziv": "B302",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 553,
+            "naziv": "B303",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 554,
+            "naziv": "B304",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 555,
+            "naziv": "B305",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 556,
+            "naziv": "B311",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 557,
+            "naziv": "B312",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 558,
+            "naziv": "B313",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 559,
+            "naziv": "B314",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 560,
+            "naziv": "B315",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 561,
+            "naziv": "B321",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 562,
+            "naziv": "B322",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 563,
+            "naziv": "B323",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 564,
+            "naziv": "B324",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 565,
+            "naziv": "B325",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 566,
+            "naziv": "B331",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 567,
+            "naziv": "B332",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 568,
+            "naziv": "B333",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 569,
+            "naziv": "B334",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 570,
+            "naziv": "B335",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 571,
+            "naziv": "B341",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 572,
+            "naziv": "B342",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 573,
+            "naziv": "B343",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 574,
+            "naziv": "B344",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 575,
+            "naziv": "B345",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 576,
+            "naziv": "B351",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 577,
+            "naziv": "B352",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 578,
+            "naziv": "B353",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 579,
+            "naziv": "B354",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 580,
+            "naziv": "B355",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 581,
+            "naziv": "B361",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 582,
+            "naziv": "B362",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 583,
+            "naziv": "B363",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 584,
+            "naziv": "B364",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 585,
+            "naziv": "B365",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 586,
+            "naziv": "B371",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 587,
+            "naziv": "B372",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 588,
+            "naziv": "B373",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 589,
+            "naziv": "B374",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 590,
+            "naziv": "B375",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 591,
+            "naziv": "B381",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 592,
+            "naziv": "B382",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 593,
+            "naziv": "B383",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 594,
+            "naziv": "B384",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 595,
+            "naziv": "B385",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 596,
+            "naziv": "B391",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 597,
+            "naziv": "B392",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 598,
+            "naziv": "B393",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 599,
+            "naziv": "B394",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 600,
+            "naziv": "B395",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 601,
+            "naziv": "B401",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 602,
+            "naziv": "B402",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 603,
+            "naziv": "B403",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 604,
+            "naziv": "B404",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 605,
+            "naziv": "B405",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 606,
+            "naziv": "B411",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 607,
+            "naziv": "B412",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 608,
+            "naziv": "B413",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 609,
+            "naziv": "B414",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 610,
+            "naziv": "B415",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 611,
+            "naziv": "B421",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 612,
+            "naziv": "B422",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 613,
+            "naziv": "B423",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 614,
+            "naziv": "B424",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 615,
+            "naziv": "B425",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 616,
+            "naziv": "B431",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 617,
+            "naziv": "B432",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 618,
+            "naziv": "B433",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 619,
+            "naziv": "B434",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 620,
+            "naziv": "B435",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 621,
+            "naziv": "B441",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 622,
+            "naziv": "B442",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 623,
+            "naziv": "B443",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 624,
+            "naziv": "B444",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 625,
+            "naziv": "B445",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 626,
+            "naziv": "B451",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 627,
+            "naziv": "B452",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 628,
+            "naziv": "B453",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 629,
+            "naziv": "B454",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 630,
+            "naziv": "B455",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 631,
+            "naziv": "B461",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 632,
+            "naziv": "B462",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 633,
+            "naziv": "B463",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 634,
+            "naziv": "B464",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 635,
+            "naziv": "B465",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 636,
+            "naziv": "B471",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 637,
+            "naziv": "B472",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 638,
+            "naziv": "B473",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 639,
+            "naziv": "B474",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 640,
+            "naziv": "B475",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 641,
+            "naziv": "B481",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 642,
+            "naziv": "B482",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 643,
+            "naziv": "B483",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 644,
+            "naziv": "B484",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 645,
+            "naziv": "B485",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 646,
+            "naziv": "B491",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 647,
+            "naziv": "B492",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 648,
+            "naziv": "B493",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 649,
+            "naziv": "B494",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 650,
+            "naziv": "B495",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 651,
+            "naziv": "B501",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 652,
+            "naziv": "B502",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 653,
+            "naziv": "B503",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 654,
+            "naziv": "B504",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 655,
+            "naziv": "B505",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 656,
+            "naziv": "B511",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 657,
+            "naziv": "B512",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 658,
+            "naziv": "B513",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 659,
+            "naziv": "B514",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 660,
+            "naziv": "B515",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 661,
+            "naziv": "B521",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 662,
+            "naziv": "B522",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 663,
+            "naziv": "B523",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 664,
+            "naziv": "B524",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 665,
+            "naziv": "B525",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 666,
+            "naziv": "B531",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 667,
+            "naziv": "B532",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 668,
+            "naziv": "B533",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 669,
+            "naziv": "B534",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 670,
+            "naziv": "B535",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 671,
+            "naziv": "B541",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 672,
+            "naziv": "B542",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 673,
+            "naziv": "B543",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 674,
+            "naziv": "B544",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 675,
+            "naziv": "B545",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 676,
+            "naziv": "B551",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 677,
+            "naziv": "B552",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 678,
+            "naziv": "B553",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 679,
+            "naziv": "B554",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 680,
+            "naziv": "B555",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 681,
+            "naziv": "B561",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 682,
+            "naziv": "B562",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 683,
+            "naziv": "B563",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 684,
+            "naziv": "B564",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 685,
+            "naziv": "B565",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 686,
+            "naziv": "B571",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 687,
+            "naziv": "B572",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 688,
+            "naziv": "B573",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 689,
+            "naziv": "B574",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 690,
+            "naziv": "B575",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 691,
+            "naziv": "B581",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 692,
+            "naziv": "B582",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 693,
+            "naziv": "B583",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 694,
+            "naziv": "B584",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 695,
+            "naziv": "B585",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 696,
+            "naziv": "B591",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 697,
+            "naziv": "B592",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 698,
+            "naziv": "B593",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 699,
+            "naziv": "B594",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 700,
+            "naziv": "B595",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 701,
+            "naziv": "B601",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 702,
+            "naziv": "B602",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 703,
+            "naziv": "B603",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 704,
+            "naziv": "B604",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 705,
+            "naziv": "B605",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 706,
+            "naziv": "B611",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 707,
+            "naziv": "B612",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 708,
+            "naziv": "B613",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 709,
+            "naziv": "B614",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 710,
+            "naziv": "B615",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 711,
+            "naziv": "B621",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 712,
+            "naziv": "B622",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 713,
+            "naziv": "B623",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 714,
+            "naziv": "B624",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 715,
+            "naziv": "B625",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 716,
+            "naziv": "B631",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 717,
+            "naziv": "B632",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 718,
+            "naziv": "B633",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 719,
+            "naziv": "B634",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 720,
+            "naziv": "B635",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 721,
+            "naziv": "B641",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 722,
+            "naziv": "B642",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 723,
+            "naziv": "B643",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 724,
+            "naziv": "B644",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 725,
+            "naziv": "B645",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 726,
+            "naziv": "B651",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 727,
+            "naziv": "B652",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 728,
+            "naziv": "B653",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 729,
+            "naziv": "B654",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 730,
+            "naziv": "B655",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 731,
+            "naziv": "B661",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 732,
+            "naziv": "B662",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 733,
+            "naziv": "B663",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 734,
+            "naziv": "B664",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 735,
+            "naziv": "B665",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 736,
+            "naziv": "B671",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 737,
+            "naziv": "B672",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 738,
+            "naziv": "B673",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 739,
+            "naziv": "B674",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 740,
+            "naziv": "B675",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 741,
+            "naziv": "B681",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 742,
+            "naziv": "B682",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 743,
+            "naziv": "B683",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 744,
+            "naziv": "B684",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 745,
+            "naziv": "B685",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 746,
+            "naziv": "B691",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 747,
+            "naziv": "B692",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 748,
+            "naziv": "B693",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 749,
+            "naziv": "B694",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 750,
+            "naziv": "B695",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 751,
+            "naziv": "B701",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 752,
+            "naziv": "B702",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 753,
+            "naziv": "B703",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 754,
+            "naziv": "B704",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 755,
+            "naziv": "B705",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 756,
+            "naziv": "B711",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 757,
+            "naziv": "B712",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 758,
+            "naziv": "B713",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 759,
+            "naziv": "B714",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 760,
+            "naziv": "B715",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 761,
+            "naziv": "B721",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 762,
+            "naziv": "B722",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 763,
+            "naziv": "B723",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 764,
+            "naziv": "B724",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 765,
+            "naziv": "B725",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 766,
+            "naziv": "B731",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 767,
+            "naziv": "B732",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 768,
+            "naziv": "B733",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 769,
+            "naziv": "B734",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 770,
+            "naziv": "B735",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 771,
+            "naziv": "B741",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 772,
+            "naziv": "B742",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 773,
+            "naziv": "B743",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 774,
+            "naziv": "B744",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 775,
+            "naziv": "B745",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 776,
+            "naziv": "B751",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 777,
+            "naziv": "B752",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 778,
+            "naziv": "B753",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 779,
+            "naziv": "B754",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 780,
+            "naziv": "B755",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 781,
+            "naziv": "B761",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 782,
+            "naziv": "B762",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 783,
+            "naziv": "B763",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 784,
+            "naziv": "B764",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 785,
+            "naziv": "B765",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 786,
+            "naziv": "B771",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 787,
+            "naziv": "B772",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 788,
+            "naziv": "B773",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 789,
+            "naziv": "B774",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 790,
+            "naziv": "B775",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 791,
+            "naziv": "B781",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 792,
+            "naziv": "B782",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 793,
+            "naziv": "B783",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 794,
+            "naziv": "B784",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 795,
+            "naziv": "B785",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 796,
+            "naziv": "B791",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 797,
+            "naziv": "B792",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 798,
+            "naziv": "B793",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 799,
+            "naziv": "B794",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 800,
+            "naziv": "B795",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 801,
+            "naziv": "B801",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 802,
+            "naziv": "B802",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 803,
+            "naziv": "B803",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 804,
+            "naziv": "B804",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 805,
+            "naziv": "B805",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 806,
+            "naziv": "B811",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 807,
+            "naziv": "B812",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 808,
+            "naziv": "B813",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 809,
+            "naziv": "B814",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 810,
+            "naziv": "B815",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 811,
+            "naziv": "B821",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 812,
+            "naziv": "B822",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 813,
+            "naziv": "B823",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 814,
+            "naziv": "B824",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 815,
+            "naziv": "B825",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 816,
+            "naziv": "B831",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 817,
+            "naziv": "B832",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 818,
+            "naziv": "B833",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 819,
+            "naziv": "B834",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 820,
+            "naziv": "B835",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 821,
+            "naziv": "B841",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 822,
+            "naziv": "B842",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 823,
+            "naziv": "B843",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 824,
+            "naziv": "B844",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 825,
+            "naziv": "B845",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "B",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 901,
+            "naziv": "C101",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 902,
+            "naziv": "C102",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 903,
+            "naziv": "C103",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 904,
+            "naziv": "C104",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 905,
+            "naziv": "C105",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 906,
+            "naziv": "C111",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 907,
+            "naziv": "C112",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 908,
+            "naziv": "C113",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 909,
+            "naziv": "C114",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 910,
+            "naziv": "C115",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 911,
+            "naziv": "C121",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 912,
+            "naziv": "C122",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 913,
+            "naziv": "C123",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 914,
+            "naziv": "C124",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 915,
+            "naziv": "C125",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 916,
+            "naziv": "C131",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 917,
+            "naziv": "C132",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 918,
+            "naziv": "C133",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 919,
+            "naziv": "C134",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 920,
+            "naziv": "C135",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 921,
+            "naziv": "C141",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 922,
+            "naziv": "C142",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 923,
+            "naziv": "C143",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 924,
+            "naziv": "C144",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 925,
+            "naziv": "C145",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 926,
+            "naziv": "C151",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 927,
+            "naziv": "C152",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 928,
+            "naziv": "C153",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 929,
+            "naziv": "C154",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 930,
+            "naziv": "C155",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 931,
+            "naziv": "C161",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 932,
+            "naziv": "C162",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 933,
+            "naziv": "C163",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 934,
+            "naziv": "C164",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 935,
+            "naziv": "C165",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 936,
+            "naziv": "C171",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 937,
+            "naziv": "C172",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 938,
+            "naziv": "C173",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 939,
+            "naziv": "C174",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 940,
+            "naziv": "C175",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 941,
+            "naziv": "C181",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 942,
+            "naziv": "C182",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 943,
+            "naziv": "C183",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 944,
+            "naziv": "C184",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 945,
+            "naziv": "C185",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 946,
+            "naziv": "C191",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 947,
+            "naziv": "C192",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 948,
+            "naziv": "C193",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 949,
+            "naziv": "C194",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 950,
+            "naziv": "C195",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 951,
+            "naziv": "C201",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 952,
+            "naziv": "C202",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 953,
+            "naziv": "C203",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 954,
+            "naziv": "C204",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 955,
+            "naziv": "C205",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 956,
+            "naziv": "C211",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 957,
+            "naziv": "C212",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 958,
+            "naziv": "C213",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 959,
+            "naziv": "C214",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 960,
+            "naziv": "C215",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 961,
+            "naziv": "C221",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 962,
+            "naziv": "C222",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 963,
+            "naziv": "C223",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 964,
+            "naziv": "C224",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 965,
+            "naziv": "C225",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 966,
+            "naziv": "C231",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 967,
+            "naziv": "C232",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 968,
+            "naziv": "C233",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 969,
+            "naziv": "C234",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 970,
+            "naziv": "C235",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 971,
+            "naziv": "C241",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 972,
+            "naziv": "C242",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 973,
+            "naziv": "C243",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 974,
+            "naziv": "C244",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 975,
+            "naziv": "C245",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 976,
+            "naziv": "C251",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 977,
+            "naziv": "C252",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 978,
+            "naziv": "C253",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 979,
+            "naziv": "C254",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 980,
+            "naziv": "C255",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 981,
+            "naziv": "C261",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 982,
+            "naziv": "C262",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 983,
+            "naziv": "C263",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 984,
+            "naziv": "C264",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 985,
+            "naziv": "C265",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 986,
+            "naziv": "C271",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 987,
+            "naziv": "C272",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 988,
+            "naziv": "C273",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 989,
+            "naziv": "C274",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 990,
+            "naziv": "C275",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 991,
+            "naziv": "C281",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 992,
+            "naziv": "C282",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 993,
+            "naziv": "C283",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 994,
+            "naziv": "C284",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 995,
+            "naziv": "C285",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 996,
+            "naziv": "C291",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 997,
+            "naziv": "C292",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 998,
+            "naziv": "C293",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 999,
+            "naziv": "C294",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1000,
+            "naziv": "C295",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1001,
+            "naziv": "C301",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1002,
+            "naziv": "C302",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1003,
+            "naziv": "C303",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1004,
+            "naziv": "C304",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1005,
+            "naziv": "C305",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1006,
+            "naziv": "C311",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1007,
+            "naziv": "C312",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1008,
+            "naziv": "C313",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1009,
+            "naziv": "C314",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1010,
+            "naziv": "C315",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1011,
+            "naziv": "C321",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1012,
+            "naziv": "C322",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1013,
+            "naziv": "C323",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1014,
+            "naziv": "C324",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1015,
+            "naziv": "C325",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1016,
+            "naziv": "C331",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1017,
+            "naziv": "C332",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1018,
+            "naziv": "C333",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1019,
+            "naziv": "C334",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1020,
+            "naziv": "C335",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1021,
+            "naziv": "C341",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1022,
+            "naziv": "C342",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1023,
+            "naziv": "C343",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1024,
+            "naziv": "C344",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1025,
+            "naziv": "C345",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1026,
+            "naziv": "C351",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1027,
+            "naziv": "C352",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1028,
+            "naziv": "C353",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1029,
+            "naziv": "C354",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1030,
+            "naziv": "C355",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1031,
+            "naziv": "C361",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1032,
+            "naziv": "C362",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1033,
+            "naziv": "C363",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1034,
+            "naziv": "C364",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1035,
+            "naziv": "C365",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1036,
+            "naziv": "C371",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1037,
+            "naziv": "C372",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1038,
+            "naziv": "C373",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1039,
+            "naziv": "C374",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1040,
+            "naziv": "C375",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1041,
+            "naziv": "C381",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1042,
+            "naziv": "C382",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1043,
+            "naziv": "C383",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1044,
+            "naziv": "C384",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1045,
+            "naziv": "C385",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1046,
+            "naziv": "C391",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1047,
+            "naziv": "C392",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1048,
+            "naziv": "C393",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1049,
+            "naziv": "C394",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1050,
+            "naziv": "C395",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1051,
+            "naziv": "C401",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1052,
+            "naziv": "C402",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1053,
+            "naziv": "C403",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1054,
+            "naziv": "C404",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1055,
+            "naziv": "C405",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "C",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1351,
+            "naziv": "D101",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1352,
+            "naziv": "D102",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1353,
+            "naziv": "D103",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1354,
+            "naziv": "D104",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1355,
+            "naziv": "D105",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1356,
+            "naziv": "D111",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1357,
+            "naziv": "D112",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1358,
+            "naziv": "D113",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1359,
+            "naziv": "D114",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1360,
+            "naziv": "D115",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1361,
+            "naziv": "D121",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1362,
+            "naziv": "D122",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1363,
+            "naziv": "D123",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1364,
+            "naziv": "D124",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1365,
+            "naziv": "D125",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1366,
+            "naziv": "D131",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1367,
+            "naziv": "D132",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1368,
+            "naziv": "D133",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1369,
+            "naziv": "D134",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1370,
+            "naziv": "D135",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1371,
+            "naziv": "D141",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1372,
+            "naziv": "D142",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1373,
+            "naziv": "D143",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1374,
+            "naziv": "D144",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1375,
+            "naziv": "D145",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1376,
+            "naziv": "D151",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1377,
+            "naziv": "D152",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1378,
+            "naziv": "D153",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1379,
+            "naziv": "D154",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1380,
+            "naziv": "D155",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1381,
+            "naziv": "D161",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1382,
+            "naziv": "D162",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1383,
+            "naziv": "D163",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1384,
+            "naziv": "D164",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1385,
+            "naziv": "D165",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1386,
+            "naziv": "D171",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1387,
+            "naziv": "D172",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1388,
+            "naziv": "D173",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1389,
+            "naziv": "D174",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1390,
+            "naziv": "D175",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1391,
+            "naziv": "D181",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1392,
+            "naziv": "D182",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1393,
+            "naziv": "D183",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1394,
+            "naziv": "D184",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1395,
+            "naziv": "D185",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1396,
+            "naziv": "D191",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1397,
+            "naziv": "D192",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1398,
+            "naziv": "D193",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1399,
+            "naziv": "D194",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1400,
+            "naziv": "D195",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1401,
+            "naziv": "D201",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1402,
+            "naziv": "D202",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1403,
+            "naziv": "D203",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1404,
+            "naziv": "D204",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1405,
+            "naziv": "D205",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1406,
+            "naziv": "D211",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1407,
+            "naziv": "D212",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1408,
+            "naziv": "D213",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1409,
+            "naziv": "D214",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1410,
+            "naziv": "D215",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1411,
+            "naziv": "D221",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1412,
+            "naziv": "D222",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1413,
+            "naziv": "D223",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1414,
+            "naziv": "D224",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1415,
+            "naziv": "D225",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1416,
+            "naziv": "D231",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1417,
+            "naziv": "D232",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1418,
+            "naziv": "D233",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1419,
+            "naziv": "D234",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1420,
+            "naziv": "D235",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1421,
+            "naziv": "D241",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1422,
+            "naziv": "D242",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1423,
+            "naziv": "D243",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1424,
+            "naziv": "D244",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1425,
+            "naziv": "D245",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1426,
+            "naziv": "D251",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1427,
+            "naziv": "D252",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1428,
+            "naziv": "D253",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1429,
+            "naziv": "D254",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1430,
+            "naziv": "D255",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1431,
+            "naziv": "D261",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1432,
+            "naziv": "D262",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1433,
+            "naziv": "D263",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1434,
+            "naziv": "D264",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1435,
+            "naziv": "D265",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1436,
+            "naziv": "D271",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1437,
+            "naziv": "D272",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1438,
+            "naziv": "D273",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1439,
+            "naziv": "D274",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1440,
+            "naziv": "D275",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1441,
+            "naziv": "D281",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1442,
+            "naziv": "D282",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1443,
+            "naziv": "D283",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1444,
+            "naziv": "D284",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1445,
+            "naziv": "D285",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1446,
+            "naziv": "D291",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1447,
+            "naziv": "D292",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1448,
+            "naziv": "D293",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1449,
+            "naziv": "D294",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1450,
+            "naziv": "D295",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1451,
+            "naziv": "D301",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1452,
+            "naziv": "D302",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1453,
+            "naziv": "D303",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1454,
+            "naziv": "D304",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1455,
+            "naziv": "D305",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1456,
+            "naziv": "D311",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1457,
+            "naziv": "D312",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1458,
+            "naziv": "D313",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1459,
+            "naziv": "D314",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1460,
+            "naziv": "D315",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1461,
+            "naziv": "D321",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1462,
+            "naziv": "D322",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1463,
+            "naziv": "D323",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1464,
+            "naziv": "D324",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1465,
+            "naziv": "D325",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1466,
+            "naziv": "D331",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1467,
+            "naziv": "D332",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1468,
+            "naziv": "D333",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1469,
+            "naziv": "D334",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1470,
+            "naziv": "D335",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1471,
+            "naziv": "D341",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1472,
+            "naziv": "D342",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1473,
+            "naziv": "D343",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1474,
+            "naziv": "D344",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1475,
+            "naziv": "D345",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1476,
+            "naziv": "D351",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1477,
+            "naziv": "D352",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1478,
+            "naziv": "D353",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1479,
+            "naziv": "D354",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1480,
+            "naziv": "D355",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1481,
+            "naziv": "D361",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1482,
+            "naziv": "D362",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1483,
+            "naziv": "D363",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1484,
+            "naziv": "D364",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1485,
+            "naziv": "D365",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1486,
+            "naziv": "D371",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1487,
+            "naziv": "D372",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1488,
+            "naziv": "D373",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1489,
+            "naziv": "D374",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1490,
+            "naziv": "D375",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1491,
+            "naziv": "D381",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1492,
+            "naziv": "D382",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1493,
+            "naziv": "D383",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1494,
+            "naziv": "D384",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1495,
+            "naziv": "D385",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1496,
+            "naziv": "D391",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1497,
+            "naziv": "D392",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1498,
+            "naziv": "D393",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1499,
+            "naziv": "D394",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1500,
+            "naziv": "D395",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1501,
+            "naziv": "D401",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1502,
+            "naziv": "D402",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1503,
+            "naziv": "D403",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1504,
+            "naziv": "D404",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1505,
+            "naziv": "D405",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1506,
+            "naziv": "D411",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1507,
+            "naziv": "D412",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1508,
+            "naziv": "D413",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1509,
+            "naziv": "D414",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1510,
+            "naziv": "D415",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1511,
+            "naziv": "D421",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1512,
+            "naziv": "D422",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1513,
+            "naziv": "D423",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1514,
+            "naziv": "D424",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1515,
+            "naziv": "D425",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1516,
+            "naziv": "D431",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1517,
+            "naziv": "D432",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1518,
+            "naziv": "D433",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1519,
+            "naziv": "D434",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1520,
+            "naziv": "D435",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1521,
+            "naziv": "D441",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1522,
+            "naziv": "D442",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1523,
+            "naziv": "D443",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1524,
+            "naziv": "D444",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1525,
+            "naziv": "D445",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1526,
+            "naziv": "D451",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1527,
+            "naziv": "D452",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1528,
+            "naziv": "D453",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1529,
+            "naziv": "D454",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1530,
+            "naziv": "D455",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1531,
+            "naziv": "D461",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1532,
+            "naziv": "D462",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1533,
+            "naziv": "D463",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1534,
+            "naziv": "D464",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1535,
+            "naziv": "D465",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1536,
+            "naziv": "D471",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1537,
+            "naziv": "D472",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1538,
+            "naziv": "D473",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1539,
+            "naziv": "D474",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1540,
+            "naziv": "D475",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1541,
+            "naziv": "D481",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1542,
+            "naziv": "D482",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1543,
+            "naziv": "D483",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1544,
+            "naziv": "D484",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1545,
+            "naziv": "D485",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1546,
+            "naziv": "D491",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1547,
+            "naziv": "D492",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1548,
+            "naziv": "D493",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1549,
+            "naziv": "D494",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "D",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589132,
+            "naziv": "FRZ05",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "FRZ",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589147,
+            "naziv": "FRZ06",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "FRZ",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589178,
+            "naziv": "FRZ08",
+            "tip": "izvozna",
+            "zauzeta": true,
+            "regal": "FRZ",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589194,
+            "naziv": "P1525",
+            "tip": "izvozna",
+            "zauzeta": true,
+            "regal": "1525",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589202,
+            "naziv": "R1525",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "1525",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589209,
+            "naziv": "T1525",
+            "tip": "uvozna",
+            "zauzeta": true,
+            "regal": "1525",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589225,
+            "naziv": "P001",
+            "tip": "izvozna",
+            "zauzeta": true,
+            "regal": "P",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589271,
+            "naziv": "P009",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "P",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589277,
+            "naziv": "PRIJEM",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "PRIJEM",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589287,
+            "naziv": "STREHA1",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "STREHA",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589294,
+            "naziv": "STREHA2",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "STREHA",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589301,
+            "naziv": "IZDAVANJE",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "IZDAVANJE",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589309,
+            "naziv": "G",
+            "tip": "izvozna",
+            "zauzeta": true,
+            "regal": "G",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589317,
+            "naziv": "TRF",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "TRF",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589327,
+            "naziv": "TRNS",
+            "tip": "izvozna",
+            "zauzeta": false,
+            "regal": "TRNS",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589334,
+            "naziv": "RRR",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "RRR",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589343,
+            "naziv": "AVI",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "AVI",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589348,
+            "naziv": "V300",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "V",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589354,
+            "naziv": "V500",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "V",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762589453,
+            "naziv": "PLATFORMA",
+            "tip": "izvozna",
+            "zauzeta": false,
+            "regal": "PLATFORMA",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762640829,
+            "naziv": "a102",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "A",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762670577,
+            "naziv": "S101",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "S",
+            "lastModified": "2025-11-10 08:04:13"
+        },
+        {
+            "id": 1762673409,
+            "naziv": "PR1001",
+            "tip": "uvozna",
+            "zauzeta": false,
+            "regal": "PR",
+            "lastModified": "2025-11-10 08:04:13"
+        }
+    ],
+    "_lastModified": "10.11.2025. u 08:45"
+}

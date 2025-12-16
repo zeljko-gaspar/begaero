@@ -1,0 +1,23 @@
+[
+    {
+        "id": 3,
+        "category": "Export stranci",
+        "subject": "Embargo iz Amerike na po\u0161tu",
+        "note": "Po\u0161ta koja treba da se \u0161alje za Ameriku, a spakovana je u kutije ne \u0161alje se za Ameriku. \u0160alju se samo vre\u0107e.",
+        "important": true
+    },
+    {
+        "id": 21,
+        "category": "Ostalo",
+        "subject": "Uputstva za prijem",
+        "note": " Procitaj Word uputstvo od Milenka - 35. strana (avi)",
+        "important": false
+    },
+    {
+        "id": 32,
+        "category": "Uvoz",
+        "subject": "LH\/OS slanje mejlova",
+        "note": "Nakon finalizovanja LH\/OS letova, potrebno je poslati komapaniji manifest na mejl.",
+        "important": true
+    }
+]

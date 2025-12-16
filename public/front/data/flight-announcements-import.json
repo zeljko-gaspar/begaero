@@ -1,0 +1,151 @@
+[
+    {
+        "id": 1762716594,
+        "flight_number": "JU211",
+        "arrival_time": "10:10",
+        "origin": "LHR",
+        "uld_types": [
+            "Bulk"
+        ],
+        "total_awb": "1",
+        "total_pcs": "5",
+        "total_weight": "63.5",
+        "notes": "",
+        "date": "09.11.2025 19:29",
+        "completed": true
+    },
+    {
+        "id": 1762716629,
+        "flight_number": "LH1736",
+        "arrival_time": "16:25",
+        "origin": "MUC",
+        "uld_types": [
+            "Bulk"
+        ],
+        "total_awb": "5",
+        "total_pcs": "16",
+        "total_weight": "775.8",
+        "notes": "",
+        "date": "09.11.2025 19:30",
+        "completed": true
+    },
+    {
+        "id": 1762723423,
+        "flight_number": "LX1418",
+        "arrival_time": "19:10",
+        "origin": "ZRH",
+        "uld_types": [
+            "Bulk"
+        ],
+        "total_awb": "1",
+        "total_pcs": "1",
+        "total_weight": "1",
+        "notes": "posta",
+        "date": "09.11.2025 21:23",
+        "completed": true
+    },
+    {
+        "id": 1762723493,
+        "flight_number": "JU417",
+        "arrival_time": "11:10",
+        "origin": "MXP",
+        "uld_types": [
+            "Bulk"
+        ],
+        "total_awb": "2",
+        "total_pcs": "10",
+        "total_weight": "78.9",
+        "notes": "",
+        "date": "09.11.2025 21:24",
+        "completed": true
+    },
+    {
+        "id": 1762723521,
+        "flight_number": "OSTALO",
+        "arrival_time": "00:00",
+        "origin": "000",
+        "uld_types": [
+            "Bulk"
+        ],
+        "total_awb": "1",
+        "total_pcs": "1",
+        "total_weight": "190",
+        "notes": "potvrda",
+        "date": "09.11.2025 21:25",
+        "completed": true
+    },
+    {
+        "id": "1762725520",
+        "flight_number": "LH1414",
+        "arrival_time": "23:55",
+        "origin": "FRA",
+        "uld_types": [
+            "Bulk"
+        ],
+        "total_awb": "2",
+        "total_pcs": "17",
+        "total_weight": "89.3",
+        "notes": "+posta",
+        "date": "09.11.2025 21:58"
+    },
+    {
+        "id": 1762725593,
+        "flight_number": "OS725",
+        "arrival_time": "23:30",
+        "origin": "VIE",
+        "uld_types": [
+            "Bulk"
+        ],
+        "total_awb": "3",
+        "total_pcs": "4",
+        "total_weight": "73.4",
+        "notes": "",
+        "date": "09.11.2025 21:59",
+        "completed": true
+    },
+    {
+        "id": 1762729192,
+        "flight_number": "JU145",
+        "arrival_time": "23:00",
+        "origin": "BUD",
+        "uld_types": [
+            "Bulk"
+        ],
+        "total_awb": "1",
+        "total_pcs": "1",
+        "total_weight": "185",
+        "notes": "",
+        "date": "09.11.2025 22:59",
+        "completed": true
+    },
+    {
+        "id": 1762733943,
+        "flight_number": "LH1736",
+        "arrival_time": "16:25",
+        "origin": "MUC",
+        "uld_types": [
+            "Bulk"
+        ],
+        "total_awb": "1",
+        "total_pcs": "1",
+        "total_weight": "1.5",
+        "notes": "POTVRDA",
+        "date": "10.11.2025 00:19",
+        "completed": true
+    },
+    {
+        "id": 1762734930,
+        "flight_number": "JU593",
+        "arrival_time": "23:40",
+        "origin": "VLC",
+        "uld_types": [
+            "Bulk"
+        ],
+        "total_awb": "1",
+        "total_pcs": "3",
+        "total_weight": "291",
+        "notes": "",
+        "date": "10.11.2025 00:35",
+        "completed": true
+    }
+]

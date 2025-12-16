@@ -1,0 +1,10 @@
+RewriteEngine On
+
+Options -Indexes
+
+# Ako fajl ili folder postoji, koristi ga direktno
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Preusmeri /nesto na index.php?page=nesto
+RewriteRule ^([^/]+)/?$ index.php?page=$1 [L,QSA]

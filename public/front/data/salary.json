@@ -1,0 +1,180 @@
+{
+    "2025": {
+        "08": {
+            "title": "08\/2025",
+            "payments": {
+                "68dac4a34e236": {
+                    "amount": "107827.03",
+                    "date": "2025-09-09",
+                    "note": "BA - plata"
+                }
+            }
+        },
+        "07": {
+            "title": "07\/2025",
+            "payments": {
+                "68dac921755ae": {
+                    "amount": "91008.58",
+                    "date": "2025-09-29",
+                    "note": "BA - plata"
+                }
+            }
+        },
+        "01": {
+            "title": "01\/2025",
+            "payments": {
+                "68dafd572b823": {
+                    "amount": "95715.89",
+                    "date": "2025-02-07",
+                    "note": "Prohuman - plata"
+                }
+            }
+        },
+        "02": {
+            "title": "02\/2025",
+            "payments": {
+                "68dafda289d25": {
+                    "amount": "91228.96",
+                    "date": "2025-03-07",
+                    "note": "Prohuman - plata"
+                }
+            }
+        },
+        "03": {
+            "title": "03\/2025",
+            "payments": {
+                "68dafde172ae9": {
+                    "amount": "95712.01",
+                    "date": "2025-04-09",
+                    "note": "Prohuman - plata"
+                }
+            }
+        },
+        "04": {
+            "title": "04\/2025",
+            "payments": {
+                "68dafe2290306": {
+                    "amount": "115559.87",
+                    "date": "2025-05-08",
+                    "note": "Prohuman - plata"
+                }
+            }
+        },
+        "05": {
+            "title": "05\/2025",
+            "payments": {
+                "68dafe9306da3": {
+                    "amount": "139762",
+                    "date": "2025-06-09",
+                    "note": "Prohuman - plata + nadoknada za neiskoriscen godisnji odmor"
+                },
+                "68db00f28f706": {
+                    "amount": "27027.77",
+                    "date": "2025-06-09",
+                    "note": "BA - plata"
+                }
+            }
+        },
+        "06": {
+            "title": "06\/2025",
+            "payments": {
+                "68daff53162be": {
+                    "amount": "98121.36",
+                    "date": "2025-07-09",
+                    "note": "BA - plata"
+                }
+            }
+        },
+        "10": {
+            "title": "10\/2025",
+            "payments": []
+        },
+        "09": {
+            "title": "09\/2025",
+            "payments": {
+                "68e7ec27d98bd": {
+                    "amount": "104867.68",
+                    "date": "2025-10-09",
+                    "note": "BA - plata"
+                },
+                "6904247c49743": {
+                    "amount": "45000",
+                    "date": "2025-10-24",
+                    "note": "Sezonski bonus"
+                }
+            }
+        },
+        "11": {
+            "title": "11\/2025",
+            "payments": {
+                "690e0714ecc1f": {
+                    "amount": "100905",
+                    "date": "2025-11-07",
+                    "note": "Plata BA"
+                }
+            }
+        }
+    },
+    "2024": {
+        "11": {
+            "title": "11\/2024",
+            "payments": {
+                "68dad219422cc": {
+                    "amount": "523.81",
+                    "date": "2024-12-05",
+                    "note": "Prohuman - prevoz"
+                },
+                "68dad23006982": {
+                    "amount": "24442.92",
+                    "date": "2024-12-09",
+                    "note": "Prohuman - plata"
+                },
+                "68db05c4c25fe": {
+                    "amount": "9468",
+                    "date": "2024-11-20",
+                    "note": "Wolt - plata"
+                }
+            }
+        },
+        "12": {
+            "title": "12\/2024",
+            "payments": {
+                "68daf3c3c7b83": {
+                    "amount": "89078",
+                    "date": "2025-01-03",
+                    "note": "Prohuman - plata"
+                },
+                "68daf3d2b9458": {
+                    "amount": "2100",
+                    "date": "2025-01-03",
+                    "note": "Prohuman - prevoz"
+                },
+                "68dafd1551fc9": {
+                    "amount": "11012.88",
+                    "date": "2025-01-17",
+                    "note": "Prohuman - bonus za praznike"
+                }
+            }
+        },
+        "09": {
+            "title": "09\/2024",
+            "payments": {
+                "68db051a595b5": {
+                    "amount": "55000",
+                    "date": "2024-10-01",
+                    "note": "Posh - plata"
+                }
+            }
+        },
+        "10": {
+            "title": "10\/2024",
+            "payments": {
+                "68db05689c3c8": {
+                    "amount": "12208.17",
+                    "date": "2025-09-29",
+                    "note": "Posh - plata"
+                }
+            }
+        }
+    }
+}

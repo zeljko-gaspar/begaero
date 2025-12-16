@@ -1,0 +1,261 @@
+<?php
+$today = date("d.m.Y");
+?>
+@extends('layouts.main')
+
+@section('title', 'CARGO MAGACIN')
+
+@section('content')
+<main class="home-page">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12">
+                <div class="mb-5" id="home-notes"></div>
+            </div>
+            <div class="col-12">
+                <div class="text-center">
+                    <h2 class="mb-3 text-background text-shadow">UVOZ NAJAVE - <?= $today ?></h2>
+                </div>
+                <div class="mb-5 announcements" id="home-imports"></div>
+            </div>
+            <div class="col-12">
+                <div class="text-center">
+                    <h2 class="mb-3 text-background text-shadow">IZVOZ NAJAVE - <?= $today ?></h2>
+                </div>
+                <div class="mb-5 announcements" id="home-exports"></div>
+            </div>
+        </div>
+    </div>
+</main>
+<div class="container my-5">
+    <div class="row">
+        <div class="col-12">
+            <h2 class="text-center">PUNKTOVI</h2>
+        </div>
+    </div>
+    <div class="row row-cols-1 row-cols-lg-2 g-4">
+        <div class="col">
+            <a href="export-foreign" class="card text-decoration-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="180" role="img"
+                    aria-label="Placeholder: IZVOZ stranci">
+                    <title>IZVOZ stranci</title>
+                    <defs>
+                        <linearGradient id="bg-gradient" x1="1" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#481780" />
+                            <stop offset="100%" stop-color="#00a0fe" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#bg-gradient)" />
+                    <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-size="45"
+                        fill="#dee2e6">IZVOZ stranci</text>
+                </svg>
+                <div class="card-body text-center">
+                    <span class="btn btn-primary">Detaljnije</span>
+                </div>
+            </a>
+        </div>
+        <div class="col">
+            <a href="export-airserbia" class="card text-decoration-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="180" role="img"
+                    aria-label="Placeholder: IZVOZ AirSerbia">
+                    <title>IZVOZ</title>
+                    <defs>
+                        <linearGradient id="bg-gradient" x1="1" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#481780" />
+                            <stop offset="100%" stop-color="#00a0fe" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#bg-gradient)" />
+                    <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-size="45"
+                        fill="#dee2e6">IZVOZ AirSerbia</text>
+                </svg>
+                <div class="card-body text-center">
+                    <span class="btn btn-primary">Detaljnije</span>
+                </div>
+            </a>
+        </div>
+        <div class="col">
+            <a href="import" class="card text-decoration-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="180" role="img"
+                    aria-label="Placeholder: UVOZ">
+                    <title>UVOZ</title>
+                    <defs>
+                        <linearGradient id="bg-gradient" x1="1" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#481780" />
+                            <stop offset="100%" stop-color="#00a0fe" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#bg-gradient)" />
+                    <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-size="45"
+                        fill="#dee2e6">UVOZ</text>
+                </svg>
+                <div class="card-body text-center">
+                    <span class="btn btn-primary">Detaljnije</span>
+                </div>
+            </a>
+        </div>
+        <div class="col">
+            <a href="billing-export" class="card text-decoration-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="180" role="img"
+                    aria-label="Placeholder: BLAGAJNA izvoz">
+                    <title>BLAGAJNA izvoz</title>
+                    <defs>
+                        <linearGradient id="bg-gradient" x1="1" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#481780" />
+                            <stop offset="100%" stop-color="#00a0fe" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#bg-gradient)" />
+                    <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-size="45"
+                        fill="#dee2e6">BLAGAJNA izvoz</text>
+                </svg>
+                <div class="card-body text-center">
+                    <span class="btn btn-primary">Detaljnije</span>
+                </div>
+            </a>
+        </div>
+        <div class="col">
+            <a href="billing-import" class="card text-decoration-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="180" role="img"
+                    aria-label="Placeholder: BLAGAJNA uvoz">
+                    <title>BLAGAJNA uvoz</title>
+                    <defs>
+                        <linearGradient id="bg-gradient" x1="1" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#481780" />
+                            <stop offset="100%" stop-color="#00a0fe" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#bg-gradient)" />
+                    <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-size="45"
+                        fill="#dee2e6">BLAGAJNA uvoz</text>
+                </svg>
+                <div class="card-body text-center">
+                    <span class="btn btn-primary">Detaljnije</span>
+                </div>
+            </a>
+        </div>
+        <div class="col">
+            <a href="gatepass" class="card text-decoration-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="180" role="img"
+                    aria-label="Placeholder: GATEPASS">
+                    <title>GATEPASS</title>
+                    <defs>
+                        <linearGradient id="bg-gradient" x1="1" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#481780" />
+                            <stop offset="100%" stop-color="#00a0fe" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#bg-gradient)" />
+                    <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-size="45"
+                        fill="#dee2e6">GATEPASS</text>
+                </svg>
+                <div class="card-body text-center">
+                    <span class="btn btn-primary">Detaljnije</span>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-12">
+            <hr class="divider">
+        </div>
+    </div>
+    <div class="row row-cols-1 row-cols-lg-2 g-4">
+        <div class="col">
+            <a class="card text-decoration-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="180" role="img"
+                    aria-label="Placeholder: IZDAVANJE">
+                    <title>IZDAVANJE</title>
+                    <defs>
+                        <linearGradient id="bg-gradient" x1="1" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#481780" />
+                            <stop offset="100%" stop-color="#00a0fe" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#bg-gradient)" />
+                    <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-size="45"
+                        fill="#dee2e6">IZDAVANJE</text>
+                </svg>
+                <div class="card-body text-center">
+                    <span class="btn btn-primary disabled">Detaljnije</span>
+                </div>
+            </a>
+        </div>
+        <div class="col">
+            <a class="card text-decoration-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="180" role="img"
+                    aria-label="Placeholder: POŠTA">
+                    <title>POŠTA</title>
+                    <defs>
+                        <linearGradient id="bg-gradient" x1="1" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#481780" />
+                            <stop offset="100%" stop-color="#00a0fe" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#bg-gradient)" />
+                    <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-size="45"
+                        fill="#dee2e6">POŠTA</text>
+                </svg>
+                <div class="card-body text-center">
+                    <span class="btn btn-primary disabled">Detaljnije</span>
+                </div>
+            </a>
+        </div>
+        <div class="col">
+            <a class="card text-decoration-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="180" role="img"
+                    aria-label="Placeholder: TRACING">
+                    <title>TRACING</title>
+                    <defs>
+                        <linearGradient id="bg-gradient" x1="1" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#481780" />
+                            <stop offset="100%" stop-color="#00a0fe" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#bg-gradient)" />
+                    <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-size="45"
+                        fill="#dee2e6">TRACING</text>
+                </svg>
+                <div class="card-body text-center">
+                    <span class="btn btn-primary disabled">Detaljnije</span>
+                </div>
+            </a>
+        </div>
+        <div class="col">
+            <a class="card text-decoration-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="180" role="img"
+                    aria-label="Placeholder: PIR">
+                    <title>PIR</title>
+                    <defs>
+                        <linearGradient id="bg-gradient" x1="1" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#481780" />
+                            <stop offset="100%" stop-color="#00a0fe" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#bg-gradient)" />
+                    <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-size="45"
+                        fill="#dee2e6">PIR</text>
+                </svg>
+                <div class="card-body text-center">
+                    <span class="btn btn-primary disabled">Detaljnije</span>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+@endsection
+
+@push('scripts')
+<script src="{{ asset('assets/js/notes.js') }}"></script>
+<script>
+    window.pageSettings = {
+        mode: 'home',
+        showCards: true
+    };
+    window.apiRoutes = {
+        homeImports: '/api/home-imports',
+        homeExports: '/api/home-exports'
+    };
+</script>
+<script src="{{ asset('assets/js/announcements.js') }}"></script>
+@endpush
