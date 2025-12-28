@@ -9,6 +9,7 @@ use App\Http\Controllers\ExportForeignDocProcedureController;
 use App\Http\Controllers\StatsPageController;
 use App\Http\Controllers\OtherController;
 use App\Http\Controllers\DocumentsController;
+use App\Http\Controllers\Admin\UserApprovalController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -95,7 +96,13 @@ Route::middleware('auth')->group(function () {
         })->name('admin-notes');
     });
 
+    Route::middleware(['auth', 'approved', 'role:admin|super-admin'])->group(function () {
+        Route::get('/admin/users/pending', [UserApprovalController::class, 'index'])
+            ->name('admin.users.pending');
 
+        Route::post('/admin/users/{user}/approve', [UserApprovalController::class, 'approve'])
+            ->name('admin.users.approve');
+    });
 });
 
 require __DIR__ . '/auth.php';

@@ -6,6 +6,7 @@
 
 
 @section('content')
+
 <main>
     <div class="container mb-5 mt-5">
         <div class="row">
