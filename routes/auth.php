@@ -60,7 +60,7 @@ Route::middleware('auth')->group(function () {
 
 Route::middleware(['auth', 'approved'])->group(function () {
 
-    Route::get('/dashboard', function () {
+    Route::get('admin/dashboard', function () {
         return view('dashboard');
     });
 
