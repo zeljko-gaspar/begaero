@@ -10,11 +10,12 @@ use Illuminate\View\View;
 class UserApprovalController extends Controller
 {
     /**
-     * Lista korisnika koji čekaju odobrenje
+     * Lista neodobrenih korisnika
      */
     public function index(): View
     {
-        $users = User::whereNull('approved_at')->get();
+        $users = User::whereNull('approved_at')->whereNull('rejected_at')
+            ->get();
 
         return view('admin.users.pending', compact('users'));
     }
@@ -29,7 +30,19 @@ class UserApprovalController extends Controller
         ]);
 
         return redirect()
-            ->route('pages.admin.pending')
-            ->with('success', 'Korisnik je uspešno odobren.');
+            ->back()
+            ->with('status', 'Korisnik je uspešno odobren.');
+    }
+
+    public function reject(User $user)
+    {
+        $user->update([
+            'rejected_at' => now(),
+            'approved_at' => null,
+        ]);
+
+        return redirect()
+            ->route('admin.users.pending')
+            ->with('status', 'Korisnik je odbijen.');
     }
 }

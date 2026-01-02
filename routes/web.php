@@ -10,6 +10,7 @@ use App\Http\Controllers\StatsPageController;
 use App\Http\Controllers\OtherController;
 use App\Http\Controllers\DocumentsController;
 use App\Http\Controllers\Admin\UserApprovalController;
+use App\Http\Controllers\Admin\AdminUserController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -96,13 +97,30 @@ Route::middleware('auth')->group(function () {
         })->name('admin-notes');
     });
 
-    Route::middleware(['auth', 'approved', 'role:admin|super-admin'])->group(function () {
-        Route::get('/admin/users/pending', [UserApprovalController::class, 'index'])
-            ->name('admin.users.pending');
+    Route::middleware(['auth', 'approved', 'role:super-admin'])
+        ->prefix('admin')
+        ->name('admin.')
+        ->group(function () {
 
-        Route::post('/admin/users/{user}/approve', [UserApprovalController::class, 'approve'])
-            ->name('admin.users.approve');
-    });
+            Route::get('/users/pending', [UserApprovalController::class, 'index'])
+                ->name('users.pending');
+
+            Route::post('/users/{user}/approve', [UserApprovalController::class, 'approve'])
+                ->name('users.approve');
+
+            Route::post('/users/{user}/reject', [UserApprovalController::class, 'reject'])
+                ->name('users.reject');
+        });
+
+    Route::middleware(['auth', 'approved', 'role:super-admin|admin'])
+        ->prefix('admin')
+        ->name('admin.')
+        ->group(function () {
+            Route::get('/users', [AdminUserController::class, 'index'])
+                ->name('users.index');
+        });
+
+
 });
 
 require __DIR__ . '/auth.php';

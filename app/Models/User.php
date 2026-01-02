@@ -48,4 +48,14 @@ class User extends Authenticatable
     {
         return !is_null($this->approved_at);
     }
+
+    public function isRejected(): bool
+    {
+        return !is_null($this->rejected_at);
+    }
+
+    public function isPending(): bool
+    {
+        return is_null($this->approved_at) && is_null($this->rejected_at);
+    }
 }

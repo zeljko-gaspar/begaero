@@ -27,6 +27,14 @@ class EnsureUserIsApproved
                 ]);
         }
 
+        if ($request->user()->isRejected()) {
+            auth()->logout();
+
+            return redirect()->route('login')->withErrors([
+                'email' => 'Vaš nalog je odbijen od strane administratora.'
+            ]);
+        }
+
         return $next($request);
     }
 }
