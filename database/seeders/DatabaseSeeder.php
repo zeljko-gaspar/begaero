@@ -21,12 +21,11 @@ class DatabaseSeeder extends Seeder
             PhonesSeeder::class,
             EmailsSeeder::class,
             ShcCodesSeeder::class,
+            ParameterSeeder::class,
+            WorkingHoursSeeder::class,
+            DocumentsSeeder::class,
+            RolesAndPermissionsSeeder::class,
+            AssignSuperAdminSeeder::class,
         ]);
-
-        $this->call(ParameterSeeder::class);
-
-        $this->call(WorkingHoursSeeder::class);
-
-        $this->call(DocumentsSeeder::class);
     }
 }
